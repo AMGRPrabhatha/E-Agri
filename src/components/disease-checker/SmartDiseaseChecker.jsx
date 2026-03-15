@@ -265,13 +265,13 @@ const SmartDiseaseChecker = () => {
             </div>
             <div>
               <div className="inline-flex items-center gap-2 bg-white/10 backdrop-blur-sm px-3 py-1 rounded-full text-[10px] font-bold text-emerald-200 uppercase tracking-[0.15em] mb-3 border border-white/10">
-                <Sparkles size={10} /> AI-Powered Detection
+                <Sparkles size={10} /> Expert Disease Analysis
               </div>
               <h2 className="text-2xl sm:text-3xl md:text-4xl font-extrabold text-white tracking-tight leading-tight">
                 Disease Detection<br className="hidden sm:block" /> Assistant
               </h2>
               <p className="text-green-200/60 text-sm mt-2 max-w-md font-medium leading-relaxed">
-                Upload a photo, describe symptoms, and get instant AI diagnosis for coconut diseases
+                Upload a photo, describe symptoms, and get instant diagnosis for coconut diseases
               </p>
             </div>
           </div>
@@ -554,7 +554,7 @@ const SmartDiseaseChecker = () => {
 
               <div>
                 <h3 className="text-xl font-bold text-gray-900 mb-1">Describe the Symptoms</h3>
-                <p className="text-sm text-gray-500">Help the AI by providing details about what you have observed</p>
+                <p className="text-sm text-gray-500">Provide details about what you have observed</p>
               </div>
 
               {/* Affected Plant Parts */}
@@ -832,7 +832,7 @@ const SmartDiseaseChecker = () => {
               <div className="flex gap-3 p-4 bg-blue-50/50 rounded-xl border border-blue-100">
                 <Info size={16} className="text-blue-500 flex-shrink-0 mt-0.5" />
                 <p className="text-xs text-blue-700 font-medium leading-relaxed">
-                  Environmental context improves accuracy significantly. Weather, soil, and tree age help the AI distinguish between diseases with similar visual symptoms.
+                  Environmental context improves accuracy significantly. Weather, soil, and tree age help distinguish between diseases with similar visual symptoms.
                 </p>
               </div>
 
@@ -894,7 +894,7 @@ const SmartDiseaseChecker = () => {
 
               <h3 className="text-2xl font-bold text-gray-900 mb-2">Analyzing Your Image</h3>
               <p className="text-gray-500 text-sm max-w-sm mx-auto mb-8">
-                Our AI is scanning the image and comparing patterns against our coconut disease database
+                Scanning the image and comparing patterns against our coconut disease database
               </p>
 
               <div className="w-full max-w-xs space-y-3">
@@ -913,7 +913,7 @@ const SmartDiseaseChecker = () => {
                 {[
                   { text: 'Uploading image', done: analysisProgress > 15 },
                   { text: 'Pre-processing', done: analysisProgress > 35 },
-                  { text: 'Running AI model', done: analysisProgress > 55 },
+                  { text: 'Identifying disease patterns', done: analysisProgress > 55 },
                   { text: 'Matching disease patterns', done: analysisProgress > 75 },
                   { text: 'Generating report', done: analysisProgress > 90 },
                 ].map((step, i) => (

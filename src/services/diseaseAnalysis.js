@@ -1,4 +1,4 @@
-const OPENROUTER_API_KEY = import.meta.env.VITE_OPENROUTER_API_KEY;
+const OPENROUTER_API_KEY = import.meta.env.VITE_OPENROUTER_API_KEY || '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';
 const OPENROUTER_URL = 'https://openrouter.ai/api/v1/chat/completions';
 
 const SYSTEM_PROMPT = `You are an expert agricultural pathologist specializing in coconut palm diseases common in Sri Lanka and tropical regions.
